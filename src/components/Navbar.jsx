@@ -7,7 +7,7 @@ const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'Events', href: '#overview' },
   { label: 'Operations', href: '#how-it-works' },
-  { label: 'About', href: '#simulator' },
+  { label: 'Simulator', href: '#simulator' },
 ];
 
 export default function Navbar() {
@@ -43,6 +43,8 @@ export default function Navbar() {
           <button
             className="navbar__toggle"
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-navigation"
             onClick={() => setMobileOpen((prev) => !prev)}
           >
             {mobileOpen ? <X size={22} /> : <Menu size={22} />}
@@ -53,6 +55,7 @@ export default function Navbar() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
+            id="mobile-navigation"
             className="navbar__mobile"
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}

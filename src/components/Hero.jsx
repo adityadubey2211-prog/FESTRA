@@ -30,6 +30,8 @@ export default function Hero() {
   }, []);
 
   useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
     const timer = setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length);
     }, 5200);
@@ -183,12 +185,11 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          <div className="hero__carousel-controls" role="tablist" aria-label="Festival scenes">
+          <div className="hero__carousel-controls" role="group" aria-label="Festival scenes">
             {HERO_SLIDES.map((slide, idx) => (
               <button
                 key={slide.id}
-                role="tab"
-                aria-selected={idx === activeSlide}
+                aria-pressed={idx === activeSlide}
                 aria-label={`Slide ${idx + 1}: ${slide.title}`}
                 className={`hero__dot ${idx === activeSlide ? 'hero__dot--active' : ''}`}
                 onClick={() => setActiveSlide(idx)}

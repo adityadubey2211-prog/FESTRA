@@ -25,6 +25,22 @@
   margin-bottom: 24px;
 }
 
+.simulator__message,
+.simulator__history {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.simulator__message--error {
+  color: #ff8c84;
+}
+
+.simulator__history {
+  margin: 18px 0 0;
+  color: var(--text-muted);
+}
+
 .sim-btn {
   padding: 11px 18px;
   border-radius: 6px;
