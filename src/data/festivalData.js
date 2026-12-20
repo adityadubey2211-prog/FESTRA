@@ -41,7 +41,6 @@ export const HERO_SLIDES = [
     accent: 'yellow',
   },
 ];
-
 export const TRAIL_IMAGES = [
   'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=500&q=80',
   'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=500&q=80',
