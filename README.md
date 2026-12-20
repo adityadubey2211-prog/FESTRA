@@ -40,9 +40,9 @@ Create and activate a virtual environment, then install backend dependencies:
 
 ```powershell
 # Windows PowerShell
-python -m venv .venv
+py -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+py -m pip install -r requirements.txt
 ```
 
 ```bash
@@ -115,6 +115,10 @@ The showcase photos and web fonts are loaded from external services, so an inter
 Run backend API tests with:
 
 ```bash
+# Windows
+py -m unittest discover -s backend -v
+
+# macOS / Linux
 python -m unittest discover -s backend -v
 ```
 
